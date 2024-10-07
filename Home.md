@@ -1,6 +1,7 @@
 Welcome to the wiki for assignment 2 in the course machine learning!
 
 # Assignment
+## Tasks
 Explore some of the following research questions:
 1) Can survey questions asked from the CDC provide accurate predictions of whether
 an individual has diabetes? Do you recommend additional features in the data?
