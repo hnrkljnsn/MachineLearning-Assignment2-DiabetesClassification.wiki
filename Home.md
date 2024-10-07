@@ -1,4 +1,5 @@
 Welcome to the wiki for assignment 2 in the course machine learning!
+
 Underneath you can find all the documentation for the assignment.
 
 # Assignment
