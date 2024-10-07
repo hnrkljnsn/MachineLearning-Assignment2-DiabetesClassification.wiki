@@ -1,7 +1,5 @@
 Welcome to the wiki for assignment 2 in the course machine learning!
 
-Underneath you can find all the documentation for the assignment.
-
 # Assignment
 Explore some of the following research questions:
 1) Can survey questions asked from the CDC provide accurate predictions of whether
