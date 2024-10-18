@@ -1,6 +1,24 @@
 Welcome to the wiki for assignment 2 in the course machine learning!
 
-# Assignment
+# Assignment 
+## Introduction
+
+This document explores key risk factors for diabetes using a dataset from the CDC’s Behavioural Risk Factor Surveillance System (BRFSS) to analyze the most predictive features and evaluate the effectiveness of machine learning models in classifying diabetes risk. The project, completed in collaboration between Helena and Henrik, focuses on analyzing risk factors and applying machine learning techniques to predict diabetes risk based on 253,680 survey responses with 21 feature variables. Together, we explored key research questions and performed a thorough analysis using various machine-learning methods. 
+
+## Key predictive factors for diabetes
+Henrik suggested Gradient Boosting to manage data variability and improve predictive accuracy by correcting previous errors. Helena concurred, noting its effectiveness in revealing insights and enhancing performance in identifying most diabetes risk factors, making it the optimal choice. Using a gradient-boosting classifier, the top five most predictive risk factors were; 
+
+* **High Blood Pressure (HighBP) - 0.285941:** This is the most significant predictor of diabetes risk. Individuals with high blood pressure are at a greater likelihood of developing diabetes, highlighting the importance of monitoring and managing blood pressure for diabetes prevention. 
+
+* **General Health Status (GenHlth) - 0.275729:** The perception of one's general health is a strong indicator of diabetes risk. Those who report poor health are more likely to have or develop diabetes, suggesting that health status assessments can be valuable in identifying at-risk individuals. 
+
+* **Body Mass Index (BMI) - 0.170019:** BMI is a well-established risk factor for diabetes. Higher BMI values correlate with increased risk, emphasizing the role of maintaining a healthy weight in diabetes prevention. 
+
+* **Age - 0.075384:** Age is another important factor; as individuals grow older, the risk of diabetes typically increases. Age-related changes in metabolism and lifestyle factors may contribute to this heightened risk. 
+
+* **High Cholesterol (HighChol) - 0.071381:** Elevated cholesterol levels are also relevant in predicting diabetes risk, indicating a potential link between lipid profiles and glucose metabolism. 
+
+# Questions
 _1) Can survey questions asked from the CDC provide accurate predictions of whether an individual has diabetes? Do you recommend additional features in the data?_
 
 The highest correlating feature in the dataset is below 0.3 (Column: GenHlth- General Health). 
@@ -30,7 +48,3 @@ _minimizing false negatives._
 
 
 ![image](https://github.com/user-attachments/assets/d006e830-4740-4329-82ae-07c17e933c22)
-
-
-# Collaboration
-blablabla
