@@ -18,6 +18,15 @@ Henrik suggested Gradient Boosting to manage data variability and improve predic
 
 * **High Cholesterol (HighChol) - 0.071381:** Elevated cholesterol levels are also relevant in predicting diabetes risk, indicating a potential link between lipid profiles and glucose metabolism. 
 
+## Subset analysis for diabetes prediction
+To determine whether a subset of the risk factors could still accurately predict diabetes, we used only the top five features (HighBP, GenHlth, BMI, Age, and HighChol) and developed a model that performed well but lacked some of the comprehensiveness because not all features were used. So, even with this smaller set of features, we achieved well-predictive results. Therefore, it is possible to use the most critical risk factors to capture a large part of the diabetes risk. 
+
+## Model comparison
+Gradient Boosting emerged as the best performer when compared with Random Forest and Logistic Regression. Its iterative learning process allows the model to learn from errors and reduce bias, making it more effective in handling imbalanced data.
+
+## Conclusion
+Our team worked collaboratively by leveraging each member's strengths, resulting in meaningful insights about diabetes risk factors and how machine learning can aid in classifying the level of risk factors causing the disease. Further data exploration and the inclusion of additional features could assist in predictions even further. 
+
 # Questions
 _1) Can survey questions asked from the CDC provide accurate predictions of whether an individual has diabetes? Do you recommend additional features in the data?_
 
@@ -26,25 +35,26 @@ This classifies as a low/moderate correlation between a persons general health a
 
 To add more accuracy to the results of the survey questions about a persons family history with the disease and lifestyle could perhaps be added.
 
+## Risk factors
 _2) What risk factors are most predictive of diabetes risk?_
 
 ![image](https://github.com/user-attachments/assets/e9eedd97-b51d-4d54-b266-804b0e301e0c)
 
-
+## Subset of risk factors
 _3) Can we use a subset of the risk factors to accurately predict whether an individual has diabetes?_
 
 ![image](https://github.com/user-attachments/assets/602371a0-2103-46a9-adf6-3b87c064e25a)
 
-
+## Different machine learning models
 _4) What machine learning models are best for classifying the disease? Compare_
 _models and explain why a model performed better based on the confusion matrix and_
 _minimizing false negatives._
 
-
+### Gradient Boosting
 ![image](https://github.com/user-attachments/assets/dbf84b07-aca0-401c-8b88-c4a7b5c98c30)
 
-
+### Random Forest
 ![image](https://github.com/user-attachments/assets/461c6e36-d56f-4c76-b32c-be288a0927d8)
 
-
+### Logistic Regression
 ![image](https://github.com/user-attachments/assets/d006e830-4740-4329-82ae-07c17e933c22)
